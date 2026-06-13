@@ -5,7 +5,7 @@
 | 🟢 | https://github.com/meshcore-dev/MeshCore/pull/1962 | Preserve time across warm resets on nRF52 | non-RTC |
 | 🔵 | https://github.com/meshcore-dev/MeshCore/pull/2088 | nRF52840 Power Management Stage 1 v2.1 - Boot lockout fix | |
 | 🔵 | https://github.com/meshcore-dev/MeshCore/pull/2627 | fix: power brownout causing early shutdown | Related to 2716 ? |
-| 🔵 | https://github.com/meshcore-dev/MeshCore/pull/2640 | fix RAK12500 i2c-ublox polling and RAK12501 | might render HW RTC usable |
+| 🔴 | https://github.com/meshcore-dev/MeshCore/pull/2640 | fix RAK12500 i2c-ublox polling and RAK12501 | might render HW RTC usable |
 | 🔵 | https://github.com/meshcore-dev/MeshCore/pull/2670 | Repeated sending for DIRECT-route packets with echo-cancellation (improves delivery, reduces floods) | |
 | 🔵 | https://github.com/meshcore-dev/MeshCore/pull/2710 | RTC CLI status | |
 | 🔵 | https://github.com/meshcore-dev/MeshCore/pull/2716 | fix some issues with RAK3401 |  |
