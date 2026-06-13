@@ -1,7 +1,7 @@
 |🚦| PR | Description | Notes |
 | ------------- | ------------- | -- | --|
-| 🔵 | https://github.com/meshcore-dev/MeshCore/pull/1287 | SX1262 Improvements - LoRa Radio reset | |
-| 🟢 | https://github.com/meshcore-dev/MeshCore/pull/1727 | Use hardware channel activity detection for checking interference | Use `set int.thresh 1` to activate hw based channel activity detection | |
+| 🔵 | https://github.com/meshcore-dev/MeshCore/pull/1287 | SX1262 Improvements - LoRa Radio reset | Wait for next PR update (2026-06-13) |
+| 🟢 | https://github.com/meshcore-dev/MeshCore/pull/1727 | Use hardware channel activity detection for checking interference | ~Use `set int.thresh 1` to activate hw based channel activity detection~ | |
 | 🟢 | https://github.com/meshcore-dev/MeshCore/pull/1962 | Preserve time across warm resets on nRF52 | non-RTC |
 | 🔵 | https://github.com/meshcore-dev/MeshCore/pull/2088 | nRF52840 Power Management Stage 1 v2.1 - Boot lockout fix | Wait for next PR update (2026-06-13) |
 | 🔴 | https://github.com/meshcore-dev/MeshCore/pull/2627 | fix: power brownout causing early shutdown | Related to 2716 ? |
