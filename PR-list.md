@@ -15,5 +15,6 @@
 
 # Merged
 
+|🚦| PR | Description | Notes |
 | ------------- | ------------- | -- | --|
 | 🟢 | https://github.com/meshcore-dev/MeshCore/pull/1727 | Use hardware channel activity detection for checking interference | ~Use `set int.thresh 1` to activate hw based channel activity detection~ | |
