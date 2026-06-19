@@ -12,6 +12,8 @@
 | 🔵 | https://github.com/meshcore-dev/MeshCore/pull/2716 | fix some issues with RAK3401 |  |
 | 🟢 | https://github.com/meshcore-dev/MeshCore/pull/2377 | Disable NRF52 undervoltage bootlock feature | Related to 2627 ? |
 | 🔵 | https://github.com/meshcore-dev/MeshCore/pull/2694 | RAK companion blue LED behavior change |
+| 🔵 | https://github.com/meshcore-dev/MeshCore/pull/2797 | Allow repeaters to restrict Flooded REQ, ANON_REQ, and RESPONSE packets |
+
 
 # Merged
 
