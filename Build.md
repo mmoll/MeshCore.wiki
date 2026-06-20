@@ -1,15 +1,15 @@
 # Build
 
-base: $HOME
+base: `$HOME/mystuff/gitrepos/meshcore`
 
 ```
-python3 -m venv meshcore
-cd meshcore && source bin/activate
+python3 -m venv venv
+cd venv && source bin/activate
 pip install -U platformio
-git clone https://github.com/mmoll/MeshCore.git
-cd MeshCore/
-pio run -e RAK_4631_repeater
-ls -l .pio/build/RAK_4631_repeater/
+cd ../MeshCore/
+export DISABLE_DEBUG=1
+export FIRMWARE_VERSION=v1.16-mmoll1
+./build.sh build-firmware RAK_4631_companion_radio_ble (RAK_4631_repeater RAK_3401_repeater)
 ```
 
 # HEX -> UF2
